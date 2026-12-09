@@ -4,7 +4,6 @@ class Xin < Formula
   url "https://github.com/onevcat/xin/archive/refs/tags/v0.1.4.tar.gz"
   sha256 "4826086226fb07d3ff1d5d9725b0fd439bd2faed8912af701c9414a8aac25169"
   license "MIT"
-  revision 1
 
   bottle do
     root_url "https://github.com/onevcat/homebrew-tap/releases/download/xin-0.1.3_1"
