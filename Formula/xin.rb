@@ -6,9 +6,9 @@ class Xin < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/onevcat/homebrew-tap/releases/download/xin-0.1.3_1"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "65ac025b602a45ec463fe73f143e2ebf5b4b2d32d5be80c9a47d1bafc006be6e"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "fa38ae78bc093d470e167a9869d20b67e119afc6ddecc34977d43b9e05d3f053"
+    root_url "https://github.com/onevcat/homebrew-tap/releases/download/xin-0.1.4"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "f91aae5b0d49bba98ecbf8b5504c48814d8d6e75801b9260946057fce293daab"
+    sha256 cellar: :any,                 x86_64_linux: "95a88f3094edffdd6ec615ddcff1efa65fd67842b3e4fb80b3729d13fd1a06e9"
   end
 
   depends_on "rust" => :build
