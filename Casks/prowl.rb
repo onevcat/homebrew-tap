@@ -1,6 +1,6 @@
 cask "prowl" do
-  version "2026.12.20"
-  sha256 "af8abb425ccb3c6ec28c10c061de939c75d7d13d92ed6bb85da9748676ef359c"
+  version "2026.12.27"
+  sha256 "58208c1414fadb31b15cc860e3e8318622b9f196f31bde20eb9c77accc68c0ad"
 
   url "https://github.com/onevcat/Prowl/releases/download/v#{version}/Prowl.dmg"
   name "Prowl"
